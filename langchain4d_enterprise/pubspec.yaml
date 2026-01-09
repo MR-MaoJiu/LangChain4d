@@ -1,0 +1,18 @@
+name: langchain4d_enterprise
+description: LangChain4d 企业级功能模块
+version: 0.1.0
+homepage: https://github.com/MR-MaoJiu/langchain4d
+publish_to: none
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  langchain4d_core:
+    path: ../langchain4d_core
+  crypto: ^3.0.3
+  logging: ^1.2.0
+
+dev_dependencies:
+  test: ^1.24.0
+  flutter_lints: ^3.0.0

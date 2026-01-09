@@ -1,0 +1,14 @@
+name: langchain4d_core
+description: 核心抽象层，定义 LangChain4d 的基础接口和数据结构
+version: 0.1.0
+homepage: https://github.com/MR-MaoJiu/langchain4d
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  meta: ^1.11.0
+
+dev_dependencies:
+  test: ^1.24.0
+  flutter_lints: ^3.0.0

@@ -1,0 +1,17 @@
+name: langchain4d_examples
+description: LangChain4d 示例代码
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  langchain4d:
+    path: ../langchain4d
+  langchain4d_openai:
+    path: ../langchain4d_openai
+  langchain4d_ollama:
+    path: ../langchain4d_ollama
+  langchain4d_local:
+    path: ../langchain4d_local
